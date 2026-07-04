@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Neighbourhood Green-Space Map</title>
+
+  <!-- Leaflet core CSS -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+
+  <!-- Project stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div id="map"></div>
+
+  <div id="tree-counter" class="panel">
+    🌳 Trees in view: <span id="tree-count">0</span>
+    &nbsp;|&nbsp;
+    🏞️ Parks in view: <span id="park-count">0</span>
+  </div>
+
+  <button id="locate-btn" class="locate-btn" title="Locate me">📍</button>
+
+  <!-- Leaflet core JS -->
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+  <!-- Leaflet.heat plugin for the tree density heatmap -->
+  <script src="https://unpkg.com/leaflet.heat@0.2.0/dist/leaflet-heat.js"></script>
+
+  <!-- Project logic -->
+  <script src="app.js"></script>
+</body>
+</html>

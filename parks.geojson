@@ -1,0 +1,61 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": { "name": "Jaffer Khan Colony Park", "area": 12000 },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [75.7830, 11.2545],
+          [75.7845, 11.2545],
+          [75.7845, 11.2558],
+          [75.7830, 11.2558],
+          [75.7830, 11.2545]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Kozhikode Beach Park", "area": 65000 },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [75.7690, 11.2480],
+          [75.7715, 11.2480],
+          [75.7715, 11.2500],
+          [75.7690, 11.2500],
+          [75.7690, 11.2480]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Mananchira Square", "area": 25000 },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [75.7795, 11.2510],
+          [75.7815, 11.2510],
+          [75.7815, 11.2525],
+          [75.7795, 11.2525],
+          [75.7795, 11.2510]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": null, "area": 4000 },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [75.7900, 11.2600],
+          [75.7910, 11.2600],
+          [75.7910, 11.2608],
+          [75.7900, 11.2608],
+          [75.7900, 11.2600]
+        ]]
+      }
+    }
+  ]
+}
